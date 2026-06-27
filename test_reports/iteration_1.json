@@ -1,0 +1,26 @@
+{
+  "summary": "Smoke-tested backend API (root, reservations create/list/validate, contact create/validate) and full frontend single-page site for Top of The Town - Neemrana. All critical paths working end-to-end including reservation persistence to MongoDB.",
+  "tested_scope": ["frontend", "backend", "integration"],
+  "passed": [
+    "GET /api/ -> 200 with {status:'ok'}",
+    "POST /api/reservations valid payload -> 200 with id; verified persistence via GET /api/reservations",
+    "POST /api/reservations invalid (missing name, guests=0) -> 422",
+    "POST /api/contact valid -> 200 with id",
+    "POST /api/contact invalid email -> 422",
+    "Home page renders all 9 sections (hero/about/services/menu/gallery/testimonials/reservation/contact/footer)",
+    "All navbar links present (about/menu/experience/gallery/contact) plus hero CTAs (reserve/menu/order)",
+    "All 6 menu tabs render (starters/mains/biryani/pizza/brewery/desserts); biryani tab shows 4 items with prices",
+    "Reservation form inline validation triggers for empty name/phone/date",
+    "Valid reservation submit shows reservation-success and integrates with backend (also visible in DB)",
+    "Contact section: phone +91 9116003099 with tel:+919116003099, Instagram href matches topofthetownneemrana, Google Maps iframe loads",
+    "Mobile viewport 400x800: navbar-mobile-open and navbar-mobile-close both work"
+  ],
+  "failed": [],
+  "notes": [
+    "Swiggy/Zomato buttons currently link to generic homepages (https://www.swiggy.com/ and https://www.zomato.com/) rather than restaurant-specific listings. Not a blocker but main agent may want to update to actual restaurant URLs when available."
+  ],
+  "action_items": [],
+  "success_rate": {"backend": "100%", "frontend": "100%"},
+  "retest_needed": false,
+  "full_testing_deferred": true
+}
