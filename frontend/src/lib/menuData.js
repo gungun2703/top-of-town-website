@@ -1,71 +1,78 @@
 // Curated menu highlights — full menu has 200+ items, these are signature picks.
+// Images sourced from Pexels/Unsplash — chosen to match each dish closely.
 export const menuCategories = [
     {
         id: "starters",
         name: "Starters & Kebabs",
         tagline: "From the tandoor & the wok",
+        hero: "https://images.pexels.com/photos/2233729/pexels-photo-2233729.jpeg",
         items: [
-            { name: "Crispy Corn Salt N Pepper", desc: "Fresh corn dusted in seasoned flour, deep fried with in-house masala.", price: 329, veg: true, signature: true },
-            { name: "Tandoori Chicken Dimsums", desc: "8 pcs · roasted in tandoor flavour, served with Asian dip.", price: 299, veg: false, signature: true },
-            { name: "Murgh Malai Tikka", desc: "Mouth-melting juicy chicken morsels, charred to order, topped with malai.", price: 429, veg: false },
-            { name: "Soya Cheesy Malai Chaap", desc: "Soya chaap in a delicious cream-and-spice marination, cooked to perfection.", price: 365, veg: true },
-            { name: "Drums of Heaven", desc: "Chicken drumsticks tossed in a red spicy dragon sauce.", price: 379, veg: false },
-            { name: "Dahi Ke Sholey", desc: "Lightly spiced hung curd with chopped onion, chillies & deep fried.", price: 349, veg: true }
+            { name: "Crispy Corn Salt N Pepper", desc: "Fresh corn dusted in seasoned flour, deep fried with in-house masala.", price: 329, veg: true, signature: true, img: "https://images.pexels.com/photos/9609844/pexels-photo-9609844.jpeg" },
+            { name: "Tandoori Chicken Dimsums", desc: "8 pcs · roasted in tandoor flavour, served with Asian dip.", price: 299, veg: false, signature: true, img: "https://images.pexels.com/photos/5848478/pexels-photo-5848478.jpeg" },
+            { name: "Murgh Malai Tikka", desc: "Mouth-melting juicy chicken morsels, charred to order, topped with malai.", price: 429, veg: false, img: "https://images.unsplash.com/photo-1610057099443-fde8c4d50f91?w=400&q=80" },
+            { name: "Soya Cheesy Malai Chaap", desc: "Soya chaap in a delicious cream-and-spice marination, cooked to perfection.", price: 365, veg: true, img: "https://images.unsplash.com/photo-1633237308525-cd587cf71926?w=400&q=80" },
+            { name: "Drums of Heaven", desc: "Chicken drumsticks tossed in a red spicy dragon sauce.", price: 379, veg: false, img: "https://images.unsplash.com/photo-1567620832903-9fc6debc209f?w=400&q=80" },
+            { name: "Dahi Ke Sholey", desc: "Lightly spiced hung curd with chopped onion, chillies & deep fried.", price: 349, veg: true, img: "https://images.unsplash.com/photo-1606491956689-2ea866880c84?w=400&q=80" }
         ]
     },
     {
         id: "mains",
         name: "Main Course",
         tagline: "Slow-cooked, deeply flavoured",
+        hero: "https://images.unsplash.com/photo-1631292784640-2b24be784d5d?w=800&q=80",
         items: [
-            { name: "Butter Chicken", desc: "Clay-oven cooked tandoori chicken immersed in rich tomato gravy.", price: 429, veg: false, signature: true },
-            { name: "Dal Makhani", desc: "Overnight cooked black lentil finished with cream and butter.", price: 329, veg: true, signature: true },
-            { name: "Paneer Lababdar", desc: "Cottage cheese dunked in creamy tomato gravy — mildly tangy, faintly sweet.", price: 399, veg: true },
-            { name: "Mutton Rajasthani Laal Maas", desc: "A rustic laal mutton with special Rajasthani blend spices and red chillies.", price: 599, veg: false },
-            { name: "Kadai Paneer", desc: "Cottage cheese braised with bell pepper in capsicum, tomato & onion masala.", price: 379, veg: true },
-            { name: "Murgh Rara", desc: "Chicken coated in fresh herbs and spices, cooked in thick keema gravy.", price: 429, veg: false }
+            { name: "Butter Chicken", desc: "Clay-oven cooked tandoori chicken immersed in rich tomato gravy.", price: 429, veg: false, signature: true, img: "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=400&q=80" },
+            { name: "Dal Makhani", desc: "Overnight cooked black lentil finished with cream and butter.", price: 329, veg: true, signature: true, img: "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=400&q=80" },
+            { name: "Paneer Lababdar", desc: "Cottage cheese dunked in creamy tomato gravy — mildly tangy, faintly sweet.", price: 399, veg: true, img: "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=400&q=80" },
+            { name: "Mutton Rajasthani Laal Maas", desc: "A rustic laal mutton with special Rajasthani blend spices and red chillies.", price: 599, veg: false, img: "https://images.unsplash.com/photo-1545247181-516773cae754?w=400&q=80" },
+            { name: "Kadai Paneer", desc: "Cottage cheese braised with bell pepper in capsicum, tomato & onion masala.", price: 379, veg: true, img: "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=400&q=80" },
+            { name: "Murgh Rara", desc: "Chicken coated in fresh herbs and spices, cooked in thick keema gravy.", price: 429, veg: false, img: "https://images.unsplash.com/photo-1604908554007-4e1ba5d09d31?w=400&q=80" }
         ]
     },
     {
         id: "biryani",
         name: "Rice · Biryani",
         tagline: "Aromatic basmati, slow dum",
+        hero: "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=800&q=80",
         items: [
-            { name: "Hyderabadi Gosht Biryani", desc: "Succulent mutton, laid on aromatic rice. Served with raita, salan & onion.", price: 499, veg: false, signature: true },
-            { name: "Chicken Hyderabadi Biryani", desc: "Delicately spiced 600g portion, served with raita, salan & onion.", price: 399, veg: false },
-            { name: "Subji Biryani", desc: "Fresh vegetables, golden hued basmati & coveted spice mix.", price: 349, veg: true },
-            { name: "Peas Pulao", desc: "Fresh peas, long grain basmati & the house spice mix.", price: 299, veg: true }
+            { name: "Hyderabadi Gosht Biryani", desc: "Succulent mutton, laid on aromatic rice. Served with raita, salan & onion.", price: 499, veg: false, signature: true, img: "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=400&q=80" },
+            { name: "Chicken Hyderabadi Biryani", desc: "Delicately spiced 600g portion, served with raita, salan & onion.", price: 399, veg: false, img: "https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=400&q=80" },
+            { name: "Subji Biryani", desc: "Fresh vegetables, golden hued basmati & coveted spice mix.", price: 349, veg: true, img: "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=400&q=80" },
+            { name: "Peas Pulao", desc: "Fresh peas, long grain basmati & the house spice mix.", price: 299, veg: true, img: "https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?w=400&q=80" }
         ]
     },
     {
         id: "pizza",
         name: "Pizza · Pasta",
         tagline: "Wood-fired & hand-tossed",
+        hero: "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800&q=80",
         items: [
-            { name: "Smoked BBQ Roasted Chicken Pizza", desc: "10\" thin crust · BBQ chicken, meatballs, onion, capsicum, mozzarella.", price: 499, veg: false, signature: true },
-            { name: "Paneer Tikka Thin Crust", desc: "10\" · Tender paneer tikka, corn, olives, onion, desi tandoori cheese.", price: 399, veg: true },
-            { name: "Classic Bolognese", desc: "Spaghetti, lamb, red wine bolognese & parmigiano reggiano.", price: 469, veg: false },
-            { name: "Veg Alfredo Pasta", desc: "Penne with assorted vegetables and a luxurious cream sauce.", price: 349, veg: true }
+            { name: "Smoked BBQ Roasted Chicken Pizza", desc: "10\" thin crust · BBQ chicken, meatballs, onion, capsicum, mozzarella.", price: 499, veg: false, signature: true, img: "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=400&q=80" },
+            { name: "Paneer Tikka Thin Crust", desc: "10\" · Tender paneer tikka, corn, olives, onion, desi tandoori cheese.", price: 399, veg: true, img: "https://images.unsplash.com/photo-1604068549290-dea0e4a305ca?w=400&q=80" },
+            { name: "Classic Bolognese", desc: "Spaghetti, lamb, red wine bolognese & parmigiano reggiano.", price: 469, veg: false, img: "https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=400&q=80" },
+            { name: "Veg Alfredo Pasta", desc: "Penne with assorted vegetables and a luxurious cream sauce.", price: 349, veg: true, img: "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=400&q=80" }
         ]
     },
     {
         id: "brewery",
         name: "Brewery · Beverages",
         tagline: "Fresh in-house craft",
+        hero: "https://images.unsplash.com/photo-1535958636474-b021ee887b13?w=800&q=80",
         items: [
-            { name: "American Craft Beer", desc: "Brewed in-house. Crisp, smooth, refreshingly clean finish.", price: null, veg: true, signature: true, label: "Ask server" },
-            { name: "Virgin Mojito", desc: "Tangy lime, mint leaves and aerated beverages over crushed ice.", price: 249, veg: true },
-            { name: "Cold Coffee", desc: "Slow-steeped, frothed and served chilled.", price: 249, veg: true },
-            { name: "Mango & Passion Smoothie", desc: "Tropical mango with passionfruit and a touch of mint.", price: 299, veg: true }
+            { name: "American Craft Beer", desc: "Brewed in-house. Crisp, smooth, refreshingly clean finish.", price: null, veg: true, signature: true, label: "Ask server", img: "https://images.unsplash.com/photo-1608270586620-248524c67de9?w=400&q=80" },
+            { name: "Virgin Mojito", desc: "Tangy lime, mint leaves and aerated beverages over crushed ice.", price: 249, veg: true, img: "https://images.unsplash.com/photo-1551538827-9c037cb4f32a?w=400&q=80" },
+            { name: "Cold Coffee", desc: "Slow-steeped, frothed and served chilled.", price: 249, veg: true, img: "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&q=80" },
+            { name: "Mango & Passion Smoothie", desc: "Tropical mango with passionfruit and a touch of mint.", price: 299, veg: true, img: "https://images.unsplash.com/photo-1623065422902-30a2d299bbe4?w=400&q=80" }
         ]
     },
     {
         id: "desserts",
         name: "Desserts",
         tagline: "A sweet finale",
+        hero: "https://images.unsplash.com/photo-1551024506-0bccd828d307?w=800&q=80",
         items: [
-            { name: "Sizzling Brownie", desc: "Warm chocolate brownie on a sizzler with vanilla ice cream.", price: 249, veg: true, signature: true },
-            { name: "Desi Ghee Gajar Halwa", desc: "ToT special · slow-cooked carrots in pure desi ghee.", price: 299, veg: true }
+            { name: "Sizzling Brownie", desc: "Warm chocolate brownie on a sizzler with vanilla ice cream.", price: 249, veg: true, signature: true, img: "https://images.unsplash.com/photo-1551024506-0bccd828d307?w=400&q=80" },
+            { name: "Desi Ghee Gajar Halwa", desc: "ToT special · slow-cooked carrots in pure desi ghee.", price: 299, veg: true, img: "https://images.unsplash.com/photo-1606471191009-63994c53433b?w=400&q=80" }
         ]
     }
 ];

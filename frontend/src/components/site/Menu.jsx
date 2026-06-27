@@ -85,15 +85,7 @@ export const Menu = () => {
                         </h3>
                         <div className="hidden lg:block mt-8 aspect-square rounded-3xl overflow-hidden">
                             <img
-                                src={
-                                    current.id === "brewery"
-                                        ? "https://customer-assets.emergentagent.com/job_craft-beer-bistro-1/artifacts/uo61clvs_TOT4.jpeg"
-                                        : current.id === "starters"
-                                        ? "https://customer-assets.emergentagent.com/job_craft-beer-bistro-1/artifacts/q3wptjcf_TOT5.jpeg"
-                                        : current.id === "mains" || current.id === "biryani"
-                                        ? "https://customer-assets.emergentagent.com/job_craft-beer-bistro-1/artifacts/t26a729m_TOT3.jpeg"
-                                        : "https://customer-assets.emergentagent.com/job_craft-beer-bistro-1/artifacts/r7glhf9y_TOT1.jpeg"
-                                }
+                                src={current.hero}
                                 alt={current.name}
                                 className="w-full h-full object-cover"
                             />
@@ -106,28 +98,40 @@ export const Menu = () => {
                                 <li
                                     key={item.name}
                                     data-testid={`menu-item-${current.id}-${i}`}
-                                    className="py-6 md:py-7 group"
+                                    className="py-6 md:py-7 group flex gap-5 md:gap-6"
                                 >
-                                    <div className="flex items-baseline gap-2">
-                                        <div className="flex items-center gap-3 flex-wrap">
-                                            <h4 className="font-serif text-xl md:text-2xl text-ink-900">
-                                                {item.name}
-                                            </h4>
-                                            <span className={`inline-block w-2.5 h-2.5 border ${item.veg ? "border-green-700 bg-green-700/20" : "border-red-700 bg-red-700/20"}`} aria-label={item.veg ? "Vegetarian" : "Non-vegetarian"} />
-                                            {item.signature && (
-                                                <span className="text-[10px] tracking-[0.2em] uppercase bg-pastel-peach/60 text-ink-900 px-2.5 py-1 rounded-full">
-                                                    Signature
-                                                </span>
-                                            )}
+                                    {item.img && (
+                                        <div className="shrink-0 w-20 h-20 md:w-24 md:h-24 rounded-2xl overflow-hidden bg-cream-200">
+                                            <img
+                                                src={item.img}
+                                                alt={item.name}
+                                                loading="lazy"
+                                                className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                                            />
                                         </div>
-                                        <span className="dotted-leader hidden md:block" />
-                                        <span className="font-serif text-xl md:text-2xl text-ink-900 whitespace-nowrap">
-                                            {item.price ? `₹${item.price}` : item.label}
-                                        </span>
+                                    )}
+                                    <div className="flex-1 min-w-0">
+                                        <div className="flex items-baseline gap-2">
+                                            <div className="flex items-center gap-3 flex-wrap">
+                                                <h4 className="font-serif text-xl md:text-2xl text-ink-900">
+                                                    {item.name}
+                                                </h4>
+                                                <span className={`inline-block w-2.5 h-2.5 border ${item.veg ? "border-green-700 bg-green-700/20" : "border-red-700 bg-red-700/20"}`} aria-label={item.veg ? "Vegetarian" : "Non-vegetarian"} />
+                                                {item.signature && (
+                                                    <span className="text-[10px] tracking-[0.2em] uppercase bg-pastel-peach/60 text-ink-900 px-2.5 py-1 rounded-full">
+                                                        Signature
+                                                    </span>
+                                                )}
+                                            </div>
+                                            <span className="dotted-leader hidden md:block" />
+                                            <span className="font-serif text-xl md:text-2xl text-ink-900 whitespace-nowrap">
+                                                {item.price ? `₹${item.price}` : item.label}
+                                            </span>
+                                        </div>
+                                        <p className="mt-2 text-ink-600 text-sm md:text-base font-light leading-relaxed max-w-2xl">
+                                            {item.desc}
+                                        </p>
                                     </div>
-                                    <p className="mt-2 text-ink-600 text-sm md:text-base font-light leading-relaxed max-w-2xl">
-                                        {item.desc}
-                                    </p>
                                 </li>
                             ))}
                         </ul>
