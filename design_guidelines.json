@@ -1,0 +1,180 @@
+{
+  "theme": "Light",
+  "archetype": "1 (Organic & Earthy) mixed with Editorial Soft Pastel",
+  "design_philosophy": "A modern, premium, high-converting marketing site for a small business. Employs a 'Light Beige Editorial' aesthetic to convey warmth, sophistication, and approachability. Uses generous whitespace, asymmetrical bento grids, and refined typography to let high-quality imagery shine. Avoids generic templates by introducing organic pastels and high-end glassmorphism elements.",
+  "colors": {
+    "background": {
+      "primary": "#FBF9F6",
+      "secondary": "#F3EFE7",
+      "tertiary": "#FFFFFF",
+      "accent_panel": "#EAE4D9"
+    },
+    "text": {
+      "primary": "#1C1B1A",
+      "secondary": "#5C5A56",
+      "muted": "#8A8782",
+      "inverse": "#FBF9F6"
+    },
+    "brand_pastels": {
+      "sage": "#B4C5B3",
+      "terracotta": "#E0A995",
+      "sand": "#D6C7B2"
+    },
+    "ui_elements": {
+      "border": "#E5DFD3",
+      "border_hover": "#CFC7B8",
+      "button_bg": "#1C1B1A",
+      "button_text": "#FBF9F6",
+      "button_hover": "#3D3A38"
+    }
+  },
+  "typography": {
+    "font_families": {
+      "heading": "Cormorant Garamond, serif",
+      "body": "Outfit, sans-serif",
+      "accent": "Outfit, sans-serif"
+    },
+    "hierarchy": {
+      "h1": "text-5xl sm:text-6xl lg:text-7xl font-light tracking-tighter leading-none text-[#1C1B1A]",
+      "h2": "text-4xl sm:text-5xl font-light tracking-tight leading-tight text-[#1C1B1A]",
+      "h3": "text-2xl sm:text-3xl font-normal text-[#1C1B1A]",
+      "h4": "text-xl font-medium text-[#1C1B1A]",
+      "body": "text-base lg:text-lg font-light leading-relaxed text-[#5C5A56]",
+      "small": "text-sm font-medium tracking-[0.1em] uppercase text-[#8A8782]",
+      "nav": "text-sm font-medium tracking-wide text-[#1C1B1A] hover:text-[#E0A995] transition-colors"
+    },
+    "setup_instructions": "Import Cormorant Garamond (Weights: 300, 400, 500, 600) and Outfit (Weights: 300, 400, 500, 600) from Google Fonts in index.html or global CSS."
+  },
+  "spacing_and_layout": {
+    "section_padding": "py-24 md:py-32",
+    "container": "max-w-7xl mx-auto px-6 md:px-12",
+    "grid_gap": "gap-8 md:gap-12",
+    "border_radius": {
+      "small": "rounded-md",
+      "medium": "rounded-2xl",
+      "large": "rounded-3xl",
+      "full": "rounded-full"
+    },
+    "shadows": {
+      "subtle": "shadow-[0_8px_30px_rgb(0,0,0,0.04)]",
+      "glass": "shadow-[0_8px_32px_rgb(0,0,0,0.08)]"
+    }
+  },
+  "components_strategy": {
+    "navigation": {
+      "style": "Crystal Glassmorphism",
+      "classes": "fixed top-0 w-full z-50 bg-[#FBF9F6]/80 backdrop-blur-xl border-b border-[#E5DFD3]/50 transition-all duration-300",
+      "mobile": "Hamburger menu opening to a full-screen pastel beige overlay."
+    },
+    "hero": {
+      "layout": "Split or Asymmetrical overlay. A large cinematic image (80vh max on mobile, 90vh on desktop) with a soft gradient overlay (bg-black/30). Floating glass box or solid warm cream box for the H1 and CTAs overlapping the bottom-left of the image.",
+      "ctas": "Primary: Solid black pill button. Secondary: Outline button with pastel background hover."
+    },
+    "about": {
+      "layout": "Side-by-side. Left: 'Editorial Ribbon' small scrolling text or soft pastel block. Right: High-quality imagery of the pub with staggered overlap.",
+      "typography": "Drop cap or large emphasis on the first few words."
+    },
+    "services": {
+      "layout": "Grid cols-1 md:grid-cols-2 lg:grid-cols-3. Use 'Neumorphic Tactile' or 'Solid Pastel' cards. Each card gets a distinct pastel background (sage, terracotta, sand) at 20% opacity. Minimalist Lucide icons."
+    },
+    "menu": {
+      "layout": "Categorized list. Avoid basic tables. Use flexbox with dotted leaders for price separation (e.g., `<div class='border-b border-dashed flex-grow mx-4'></div>`). Large serif category titles.",
+      "accents": "Intersperse small, high-quality circular food images next to signature items."
+    },
+    "gallery": {
+      "layout": "Bento Grid (Mode A: Tetris). grid-cols-1 md:grid-cols-8 lg:grid-cols-12 gap-4 or gap-6. Mix tall, square, and wide spans to create an artistic collage."
+    },
+    "testimonials": {
+      "layout": "Carousel (Embla or native scroll snap). Cards should have a pure white background, subtle shadow, and a quote icon in pastel terracotta.",
+      "typography": "Body text in serif italic for an editorial feel."
+    },
+    "reservation_form": {
+      "components": "Shadcn UI (Form, Input, Select, Popover/Calendar, Button).",
+      "customization": "Override default borders. Use inputs with `bg-transparent border-b-2 border-[#E5DFD3] rounded-none px-0 focus-visible:ring-0 focus-visible:border-[#1C1B1A]`. Soft beige background for the form container."
+    },
+    "footer": {
+      "layout": "Dark contrast. Background: #1C1B1A, Text: #FBF9F6. Massive typography for the logo/name. Generous spacing (py-20)."
+    }
+  },
+  "motion_and_interactions": {
+    "library": "framer-motion",
+    "global": "Smooth scrolling via `lenis` is highly recommended if environment permits.",
+    "on_scroll": "Staggered fade-up (`y: 30`, `opacity: 0` to `1`) with custom ease `[0.22, 1, 0.36, 1]`.",
+    "hover_states": "Images slightly scale up (`scale: 1.05`) within `overflow-hidden` containers. Buttons lift slightly (`-translate-y-1`) with enhanced shadow."
+  },
+  "icons": {
+    "library": "lucide-react",
+    "style": "Stroke width 1.5, size 24 for standard, 32 for prominent features. Use generic lucide icons for Zomato/Swiggy if brand icons unavailable (e.g., ShoppingBag, Utensils)."
+  },
+  "image_urls": {
+    "hero": [
+      {
+        "url": "https://images.pexels.com/photos/34443120/pexels-photo-34443120.jpeg",
+        "description": "Rooftop bar at sunset, fashion vibe, perfect for Skybar hero",
+        "alt": "Top of the Town Skybar Sunset"
+      },
+      {
+        "url": "https://images.pexels.com/photos/10135116/pexels-photo-10135116.jpeg",
+        "description": "Elegant warm lit interior for fallback or split hero",
+        "alt": "Elegant restaurant interior"
+      }
+    ],
+    "about": [
+      {
+        "url": "https://images.pexels.com/photos/27623973/pexels-photo-27623973.jpeg",
+        "description": "Craft beer close up, highlights the brewery aspect",
+        "alt": "Fresh in-house craft beer"
+      }
+    ],
+    "services": [
+      {
+        "url": "https://images.pexels.com/photos/36869274/pexels-photo-36869274.jpeg",
+        "description": "Rooftop night view for Sky Bar service",
+        "alt": "Rooftop sky bar at night"
+      },
+      {
+        "url": "https://images.pexels.com/photos/17541187/pexels-photo-17541187.jpeg",
+        "description": "Live music stage setting",
+        "alt": "Live music and events"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1577056922428-a511301a562d",
+        "description": "Outdoor seating aesthetic",
+        "alt": "Outdoor seating area"
+      }
+    ],
+    "menu_highlights": [
+      {
+        "url": "https://images.pexels.com/photos/35539329/pexels-photo-35539329.jpeg",
+        "description": "Delicious Biryani",
+        "alt": "Authentic Biryani"
+      },
+      {
+        "url": "https://images.pexels.com/photos/19786235/pexels-photo-19786235.jpeg",
+        "description": "Gourmet Pizza",
+        "alt": "Wood fired Pizza"
+      },
+      {
+        "url": "https://images.pexels.com/photos/7563033/pexels-photo-7563033.jpeg",
+        "description": "Tandoori Dimsums (represented by dimsum image)",
+        "alt": "Dimsums"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1551024506-0bccd828d307",
+        "description": "Sizzling Brownie",
+        "alt": "Sizzling Brownie Dessert"
+      }
+    ]
+  },
+  "instructions_to_main_agent": [
+    "Install `lucide-react`, `framer-motion`, and any required Shadcn components (Form, Input, Select, Button, Calendar/Popover, Carousel).",
+    "Ensure `Cormorant Garamond` and `Outfit` are imported via Google Fonts.",
+    "Use Tailwind configuration to add the custom colors listed under 'colors'.",
+    "Follow the 'Light Beige Editorial' aesthetic. Do NOT use heavy box-shadows or dark mode globally. Keep the layout airy and breathable.",
+    "All interactive elements (buttons, inputs, links, menu items) MUST have `data-testid` attributes (e.g., `data-testid='hero-cta-button'`).",
+    "Use pure HTML/Tailwind for structural creative layouts (like the Bento gallery and Hero), and Shadcn for interactive logic (Reservation form).",
+    "For the menu, avoid a boring table. Make it look like a high-end physical menu using flexbox, dotted borders for price separation, and elegant typography.",
+    "Ensure the hero image has an overlay so text is highly readable, meeting APCA/WCAG standards.",
+    "Embed the Google Maps iframe in the Contact section using standard iframe tags."
+  ]
+}
