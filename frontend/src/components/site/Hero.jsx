@@ -84,8 +84,8 @@ export const Hero = () => {
                     <div className="lg:col-span-5 relative">
                         <div className="relative aspect-[4/5] rounded-3xl overflow-hidden shadow-[0_30px_60px_-20px_rgba(28,27,26,0.25)]">
                             <img
-                                src="https://images.pexels.com/photos/34443120/pexels-photo-34443120.jpeg"
-                                alt="Top of The Town rooftop skybar at sunset"
+                                src="https://customer-assets.emergentagent.com/job_craft-beer-bistro-1/artifacts/r7glhf9y_TOT1.jpeg"
+                                alt="Top of The Town rooftop pool, outdoor seating with sky view"
                                 className="absolute inset-0 w-full h-full object-cover"
                             />
                             <div className="absolute inset-0 bg-gradient-to-t from-ink-900/30 via-transparent to-transparent" />
@@ -97,8 +97,8 @@ export const Hero = () => {
                         </div>
                         <div className="hidden md:block absolute -bottom-10 -left-12 w-44 h-44 rounded-3xl overflow-hidden border-[6px] border-cream-100 shadow-xl">
                             <img
-                                src="https://images.pexels.com/photos/27623973/pexels-photo-27623973.jpeg"
-                                alt="Freshly poured craft beer"
+                                src="https://customer-assets.emergentagent.com/job_craft-beer-bistro-1/artifacts/uo61clvs_TOT4.jpeg"
+                                alt="In-house brewery bar with hanging glasses"
                                 className="w-full h-full object-cover"
                             />
                         </div>

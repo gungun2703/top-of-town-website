@@ -14,8 +14,8 @@ export const About = () => {
                     <div className="lg:col-span-5 order-2 lg:order-1 relative">
                         <div className="relative aspect-[4/5] rounded-3xl overflow-hidden">
                             <img
-                                src="https://images.pexels.com/photos/10135116/pexels-photo-10135116.jpeg"
-                                alt="Warm restaurant interior"
+                                src="https://customer-assets.emergentagent.com/job_craft-beer-bistro-1/artifacts/uo61clvs_TOT4.jpeg"
+                                alt="Top of The Town in-house brewery and bar"
                                 className="absolute inset-0 w-full h-full object-cover"
                             />
                         </div>

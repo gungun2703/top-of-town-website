@@ -86,17 +86,13 @@ export const Menu = () => {
                         <div className="hidden lg:block mt-8 aspect-square rounded-3xl overflow-hidden">
                             <img
                                 src={
-                                    current.id === "biryani"
-                                        ? "https://images.pexels.com/photos/35539329/pexels-photo-35539329.jpeg"
-                                        : current.id === "pizza"
-                                        ? "https://images.pexels.com/photos/19786235/pexels-photo-19786235.jpeg"
-                                        : current.id === "brewery"
-                                        ? "https://images.pexels.com/photos/27623973/pexels-photo-27623973.jpeg"
+                                    current.id === "brewery"
+                                        ? "https://customer-assets.emergentagent.com/job_craft-beer-bistro-1/artifacts/uo61clvs_TOT4.jpeg"
                                         : current.id === "starters"
-                                        ? "https://images.pexels.com/photos/7563033/pexels-photo-7563033.jpeg"
-                                        : current.id === "desserts"
-                                        ? "https://images.unsplash.com/photo-1551024506-0bccd828d307"
-                                        : "https://images.pexels.com/photos/10135116/pexels-photo-10135116.jpeg"
+                                        ? "https://customer-assets.emergentagent.com/job_craft-beer-bistro-1/artifacts/q3wptjcf_TOT5.jpeg"
+                                        : current.id === "mains" || current.id === "biryani"
+                                        ? "https://customer-assets.emergentagent.com/job_craft-beer-bistro-1/artifacts/t26a729m_TOT3.jpeg"
+                                        : "https://customer-assets.emergentagent.com/job_craft-beer-bistro-1/artifacts/r7glhf9y_TOT1.jpeg"
                                 }
                                 alt={current.name}
                                 className="w-full h-full object-cover"

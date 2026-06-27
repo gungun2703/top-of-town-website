@@ -100,13 +100,19 @@ export const services = [
     { icon: "Trees", title: "Outdoor Seating", desc: "Open-air decks under the stars — perfect for unhurried evenings and unhurried conversations.", color: "bg-pastel-peach/30" }
 ];
 
+// Real photographs of Top of The Town - Neemrana
+export const REAL_IMAGES = {
+    rooftopPool: "https://customer-assets.emergentagent.com/job_craft-beer-bistro-1/artifacts/r7glhf9y_TOT1.jpeg",
+    foodSpread: "https://customer-assets.emergentagent.com/job_craft-beer-bistro-1/artifacts/t26a729m_TOT3.jpeg",
+    bar: "https://customer-assets.emergentagent.com/job_craft-beer-bistro-1/artifacts/uo61clvs_TOT4.jpeg",
+    poolsidePlate: "https://customer-assets.emergentagent.com/job_craft-beer-bistro-1/artifacts/q3wptjcf_TOT5.jpeg"
+};
+
 export const galleryImages = [
-    { src: "https://images.pexels.com/photos/34443120/pexels-photo-34443120.jpeg", alt: "Skybar sunset", span: "md:col-span-5 md:row-span-2" },
-    { src: "https://images.pexels.com/photos/27623973/pexels-photo-27623973.jpeg", alt: "Fresh craft beer", span: "md:col-span-3" },
-    { src: "https://images.pexels.com/photos/35539329/pexels-photo-35539329.jpeg", alt: "Biryani", span: "md:col-span-4" },
-    { src: "https://images.pexels.com/photos/19786235/pexels-photo-19786235.jpeg", alt: "Wood fired pizza", span: "md:col-span-4" },
-    { src: "https://images.pexels.com/photos/36869274/pexels-photo-36869274.jpeg", alt: "Rooftop night view", span: "md:col-span-3" },
-    { src: "https://images.pexels.com/photos/17541187/pexels-photo-17541187.jpeg", alt: "Live music nights", span: "md:col-span-5" }
+    { src: REAL_IMAGES.rooftopPool, alt: "Rooftop pool & outdoor seating", span: "md:col-span-7 md:row-span-2" },
+    { src: REAL_IMAGES.bar, alt: "In-house brewery & bar", span: "md:col-span-5" },
+    { src: REAL_IMAGES.foodSpread, alt: "Signature spread & cocktails", span: "md:col-span-5" },
+    { src: REAL_IMAGES.poolsidePlate, alt: "Poolside plating", span: "md:col-span-7" }
 ];
 
 export const BUSINESS = {
