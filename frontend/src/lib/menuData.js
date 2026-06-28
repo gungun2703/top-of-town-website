@@ -12,7 +12,7 @@ export const menuCategories = [
             { name: "Murgh Malai Tikka", desc: "Mouth-melting juicy chicken morsels, charred to order, topped with malai.", price: 429, veg: false, img: "https://images.unsplash.com/photo-1610057099443-fde8c4d50f91?w=400&q=80" },
             { name: "Soya Cheesy Malai Chaap", desc: "Soya chaap in a delicious cream-and-spice marination, cooked to perfection.", price: 365, veg: true, img: "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=400&q=80" },
             { name: "Drums of Heaven", desc: "Chicken drumsticks tossed in a red spicy dragon sauce.", price: 379, veg: false, img: "https://images.unsplash.com/photo-1567620832903-9fc6debc209f?w=400&q=80" },
-            { name: "Dahi Ke Sholey", desc: "Lightly spiced hung curd with chopped onion, chillies & deep fried.", price: 349, veg: true, img: "https://images.unsplash.com/photo-1626100134240-71c4e0bff5a2?w=400&q=80" }
+            { name: "Dahi Ke Sholey", desc: "Lightly spiced hung curd with chopped onion, chillies & deep fried.", price: 349, veg: true, img: "https://customer-assets.emergentagent.com/job_craft-beer-bistro-1/artifacts/xq4xfawz_dahi.jpeg" }
         ]
     },
     {
@@ -26,7 +26,7 @@ export const menuCategories = [
             { name: "Paneer Lababdar", desc: "Cottage cheese dunked in creamy tomato gravy — mildly tangy, faintly sweet.", price: 399, veg: true, img: "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=400&q=80" },
             { name: "Mutton Rajasthani Laal Maas", desc: "A rustic laal mutton with special Rajasthani blend spices and red chillies.", price: 599, veg: false, img: "https://images.unsplash.com/photo-1545247181-516773cae754?w=400&q=80" },
             { name: "Kadai Paneer", desc: "Cottage cheese braised with bell pepper in capsicum, tomato & onion masala.", price: 379, veg: true, img: "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=400&q=80" },
-            { name: "Murgh Rara", desc: "Chicken coated in fresh herbs and spices, cooked in thick keema gravy.", price: 429, veg: false, img: "https://images.unsplash.com/photo-1604908554007-4e1ba5d09d31?w=400&q=80" }
+            { name: "Murgh Rara", desc: "Chicken coated in fresh herbs and spices, cooked in thick keema gravy.", price: 429, veg: false, img: "https://customer-assets.emergentagent.com/job_craft-beer-bistro-1/artifacts/uvpy8el9_rara.jpeg" }
         ]
     },
     {
@@ -48,7 +48,7 @@ export const menuCategories = [
         hero: "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800&q=80",
         items: [
             { name: "Smoked BBQ Roasted Chicken Pizza", desc: "10\" thin crust · BBQ chicken, meatballs, onion, capsicum, mozzarella.", price: 499, veg: false, signature: true, img: "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=400&q=80" },
-            { name: "Paneer Tikka Thin Crust", desc: "10\" · Tender paneer tikka, corn, olives, onion, desi tandoori cheese.", price: 399, veg: true, img: "https://images.unsplash.com/photo-1604068549290-dea0e4a305ca?w=400&q=80" },
+            { name: "Paneer Tikka Thin Crust", desc: "10\" · Tender paneer tikka, corn, olives, onion, desi tandoori cheese.", price: 399, veg: true, img: "https://customer-assets.emergentagent.com/job_craft-beer-bistro-1/artifacts/0pw5k3vv_pizza.jpeg" },
             { name: "Classic Bolognese", desc: "Spaghetti, lamb, red wine bolognese & parmigiano reggiano.", price: 469, veg: false, img: "https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=400&q=80" },
             { name: "Veg Alfredo Pasta", desc: "Penne with assorted vegetables and a luxurious cream sauce.", price: 349, veg: true, img: "https://images.unsplash.com/photo-1645112411341-6c4fd023714a?w=400&q=80" }
         ]
@@ -72,7 +72,7 @@ export const menuCategories = [
         hero: "https://images.unsplash.com/photo-1551024506-0bccd828d307?w=800&q=80",
         items: [
             { name: "Sizzling Brownie", desc: "Warm chocolate brownie on a sizzler with vanilla ice cream.", price: 249, veg: true, signature: true, img: "https://images.unsplash.com/photo-1551024506-0bccd828d307?w=400&q=80" },
-            { name: "Desi Ghee Gajar Halwa", desc: "ToT special · slow-cooked carrots in pure desi ghee.", price: 299, veg: true, img: "https://images.unsplash.com/photo-1635146037526-a75e6905ad78?w=400&q=80" }
+            { name: "Desi Ghee Gajar Halwa", desc: "ToT special · slow-cooked carrots in pure desi ghee.", price: 299, veg: true, img: "https://customer-assets.emergentagent.com/job_craft-beer-bistro-1/artifacts/z9fsi95o_gajar.jpeg" }
         ]
     }
 ];
@@ -139,3 +139,4 @@ export const BUSINESS = {
     zomato: "https://www.zomato.com/neemrana/top-of-the-town-neemrana/order",
     mapEmbed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1804254.4177843365!2d74.35976928876957!3d27.965294915211132!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x396d55d98dac4c19%3A0x1fa36d93a681465e!2sTop%20of%20The%20Town%20-%20Neemrana%20%7C%20Brewery%20%7C%20Restaurant%20%7C%20Skybar!5e0!3m2!1sen!2sin!4v1782559885345!5m2!1sen!2sin"
 };
+
