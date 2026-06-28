@@ -7,7 +7,7 @@ export const menuCategories = [
         tagline: "From the tandoor & the wok",
         hero: "https://images.pexels.com/photos/2233729/pexels-photo-2233729.jpeg",
         items: [
-            { name: "Crispy Corn Salt N Pepper", desc: "Fresh corn dusted in seasoned flour, deep fried with in-house masala.", price: 329, veg: true, signature: true, img: "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=400&q=80&sig=1" },
+            { name: "Crispy Corn Salt N Pepper", desc: "Fresh corn dusted in seasoned flour, deep fried with in-house masala.", price: 329, veg: true, signature: true, img: "https://customer-assets.emergentagent.com/job_craft-beer-bistro-1/artifacts/bhr6eqoy_crispycorn.jpeg" },
             { name: "Tandoori Chicken Dimsums", desc: "8 pcs · roasted in tandoor flavour, served with Asian dip.", price: 299, veg: false, signature: true, img: "https://images.unsplash.com/photo-1496116218417-1a781b1c416c?w=400&q=80" },
             { name: "Murgh Malai Tikka", desc: "Mouth-melting juicy chicken morsels, charred to order, topped with malai.", price: 429, veg: false, img: "https://images.unsplash.com/photo-1610057099443-fde8c4d50f91?w=400&q=80" },
             { name: "Soya Cheesy Malai Chaap", desc: "Soya chaap in a delicious cream-and-spice marination, cooked to perfection.", price: 365, veg: true, img: "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=400&q=80" },
@@ -38,7 +38,7 @@ export const menuCategories = [
             { name: "Hyderabadi Gosht Biryani", desc: "Succulent mutton, laid on aromatic rice. Served with raita, salan & onion.", price: 499, veg: false, signature: true, img: "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=400&q=80" },
             { name: "Chicken Hyderabadi Biryani", desc: "Delicately spiced 600g portion, served with raita, salan & onion.", price: 399, veg: false, img: "https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=400&q=80" },
             { name: "Subji Biryani", desc: "Fresh vegetables, golden hued basmati & coveted spice mix.", price: 349, veg: true, img: "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=400&q=80" },
-            { name: "Peas Pulao", desc: "Fresh peas, long grain basmati & the house spice mix.", price: 299, veg: true, img: "https://images.unsplash.com/photo-1596797038530-2c107229654b?w=400&q=80" }
+            { name: "Peas Pulao", desc: "Fresh peas, long grain basmati & the house spice mix.", price: 299, veg: true, img: "https://customer-assets.emergentagent.com/job_craft-beer-bistro-1/artifacts/fhtftimp_one.jpeg" }
         ]
     },
     {
@@ -128,6 +128,8 @@ export const BUSINESS = {
     location: "CP-4 Regent Square Mall, Japanese Zone NIA, Neemrana, Rajasthan 301705",
     phone: "+91 9116003099",
     phoneLink: "tel:+919116003099",
+    phone2: "+91 92161 41659",
+    phone2Link: "tel:+919216141659",
     email: "info.totneemrana@gmail.com",
     emailLink: "mailto:info.totneemrana@gmail.com",
     hours: "11:00 AM – 11:00 PM · Daily",

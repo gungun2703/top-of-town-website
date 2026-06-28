@@ -44,6 +44,13 @@ export const Contact = () => {
                                     >
                                         {BUSINESS.phone}
                                     </a>
+                                    <a
+                                        href={BUSINESS.phone2Link}
+                                        data-testid="contact-phone-2"
+                                        className="font-serif text-xl text-ink-900 hover:text-[#E0A995] transition block"
+                                    >
+                                        {BUSINESS.phone2}
+                                    </a>
                                 </div>
                             </div>
 

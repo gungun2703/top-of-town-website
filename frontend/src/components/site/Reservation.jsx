@@ -2,6 +2,7 @@ import { useState } from "react";
 import axios from "axios";
 import { CheckCircle2, ArrowUpRight, Loader2 } from "lucide-react";
 import { useReveal } from "../../lib/useReveal";
+import { BUSINESS } from "../../lib/menuData";
 
 const API = `${process.env.REACT_APP_BACKEND_URL}/api`;
 
@@ -85,7 +86,8 @@ export const Reservation = () => {
                             </div>
                             <div>
                                 <div className="text-xs tracking-[0.25em] uppercase text-ink-600">Phone</div>
-                                <a href="tel:+919116003099" className="font-serif text-xl text-ink-900 mt-1 hover:text-[#E0A995] transition block">+91 91160 03099</a>
+                                <a href={BUSINESS.phoneLink} className="font-serif text-xl text-ink-900 mt-1 hover:text-[#E0A995] transition block">{BUSINESS.phone}</a>
+                                <a href={BUSINESS.phone2Link} className="font-serif text-xl text-ink-900 hover:text-[#E0A995] transition block">{BUSINESS.phone2}</a>
                             </div>
                         </div>
                     </div>
