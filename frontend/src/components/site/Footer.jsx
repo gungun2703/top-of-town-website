@@ -1,4 +1,4 @@
-import { Instagram, Phone, MapPin, ArrowUpRight } from "lucide-react";
+import { Instagram, Phone, MapPin, Mail, ArrowUpRight } from "lucide-react";
 import { BUSINESS } from "../../lib/menuData";
 
 export const Footer = () => {
@@ -26,9 +26,13 @@ export const Footer = () => {
                             <MapPin className="w-4 h-4 mt-1 text-[#E0A995]" strokeWidth={1.5} />
                             <span className="text-sm text-cream-100/80">{BUSINESS.location}</span>
                         </div>
-                        <a href={BUSINESS.phoneLink} className="flex items-center gap-3 text-sm text-cream-100/80 hover:text-[#E0A995] transition">
+                        <a href={BUSINESS.phoneLink} className="flex items-center gap-3 text-sm text-cream-100/80 hover:text-[#E0A995] transition mb-3">
                             <Phone className="w-4 h-4 text-[#E0A995]" strokeWidth={1.5} />
                             {BUSINESS.phone}
+                        </a>
+                        <a href={BUSINESS.emailLink} data-testid="footer-email" className="flex items-center gap-3 text-sm text-cream-100/80 hover:text-[#E0A995] transition break-all">
+                            <Mail className="w-4 h-4 text-[#E0A995] shrink-0" strokeWidth={1.5} />
+                            {BUSINESS.email}
                         </a>
                     </div>
 
@@ -43,15 +47,6 @@ export const Footer = () => {
                                 className="inline-flex items-center gap-2 text-sm text-cream-100/80 hover:text-[#E0A995] transition"
                             >
                                 <Instagram className="w-4 h-4" strokeWidth={1.5} /> @topofthetownneemrana
-                            </a>
-                            <a
-                                href={BUSINESS.swiggy}
-                                target="_blank"
-                                rel="noreferrer"
-                                data-testid="footer-swiggy"
-                                className="inline-flex items-center gap-2 text-sm text-cream-100/80 hover:text-[#E0A995] transition"
-                            >
-                                Order on Swiggy <ArrowUpRight className="w-3.5 h-3.5" strokeWidth={1.5} />
                             </a>
                             <a
                                 href={BUSINESS.zomato}

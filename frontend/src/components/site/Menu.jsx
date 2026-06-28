@@ -32,20 +32,11 @@ export const Menu = () => {
                         </p>
                         <div className="mt-5 flex flex-wrap gap-3">
                             <a
-                                href={BUSINESS.swiggy}
-                                target="_blank"
-                                rel="noreferrer"
-                                data-testid="menu-swiggy-btn"
-                                className="inline-flex items-center gap-2 bg-pastel-peach/70 hover:bg-pastel-peach text-ink-900 px-5 py-2.5 rounded-full text-sm transition"
-                            >
-                                Order on Swiggy <ArrowUpRight className="w-4 h-4" strokeWidth={1.5} />
-                            </a>
-                            <a
                                 href={BUSINESS.zomato}
                                 target="_blank"
                                 rel="noreferrer"
                                 data-testid="menu-zomato-btn"
-                                className="inline-flex items-center gap-2 bg-pastel-terracotta/50 hover:bg-pastel-terracotta/70 text-ink-900 px-5 py-2.5 rounded-full text-sm transition"
+                                className="inline-flex items-center gap-2 bg-pastel-terracotta/60 hover:bg-pastel-terracotta text-ink-900 px-5 py-2.5 rounded-full text-sm transition"
                             >
                                 Order on Zomato <ArrowUpRight className="w-4 h-4" strokeWidth={1.5} />
                             </a>

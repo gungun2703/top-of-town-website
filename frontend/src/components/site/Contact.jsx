@@ -1,4 +1,4 @@
-import { Phone, MapPin, Clock, Instagram, ArrowUpRight } from "lucide-react";
+import { Phone, MapPin, Clock, Instagram, ArrowUpRight, Mail } from "lucide-react";
 import { BUSINESS } from "../../lib/menuData";
 import { useReveal } from "../../lib/useReveal";
 
@@ -56,6 +56,22 @@ export const Contact = () => {
                                     <div className="font-serif text-xl text-ink-900 mt-1">{BUSINESS.hours}</div>
                                 </div>
                             </div>
+
+                            <div className="flex items-start gap-4">
+                                <div className="w-11 h-11 rounded-full bg-pastel-terracotta/40 flex items-center justify-center shrink-0">
+                                    <Mail className="w-5 h-5 text-ink-900" strokeWidth={1.4} />
+                                </div>
+                                <div className="min-w-0">
+                                    <div className="text-xs tracking-[0.25em] uppercase text-ink-600">Email</div>
+                                    <a
+                                        href={BUSINESS.emailLink}
+                                        data-testid="contact-email"
+                                        className="font-serif text-xl text-ink-900 mt-1 hover:text-[#E0A995] transition block break-all"
+                                    >
+                                        {BUSINESS.email}
+                                    </a>
+                                </div>
+                            </div>
                         </div>
 
                         <div className="mt-10 flex flex-wrap gap-3">
@@ -69,22 +85,13 @@ export const Contact = () => {
                                 <Instagram className="w-4 h-4" strokeWidth={1.5} /> Instagram
                             </a>
                             <a
-                                href={BUSINESS.swiggy}
-                                target="_blank"
-                                rel="noreferrer"
-                                data-testid="contact-swiggy-btn"
-                                className="inline-flex items-center gap-2 bg-pastel-peach/70 hover:bg-pastel-peach text-ink-900 px-5 py-2.5 rounded-full text-sm transition"
-                            >
-                                Swiggy <ArrowUpRight className="w-4 h-4" strokeWidth={1.5} />
-                            </a>
-                            <a
                                 href={BUSINESS.zomato}
                                 target="_blank"
                                 rel="noreferrer"
                                 data-testid="contact-zomato-btn"
-                                className="inline-flex items-center gap-2 bg-pastel-terracotta/50 hover:bg-pastel-terracotta/70 text-ink-900 px-5 py-2.5 rounded-full text-sm transition"
+                                className="inline-flex items-center gap-2 bg-pastel-terracotta/60 hover:bg-pastel-terracotta text-ink-900 px-5 py-2.5 rounded-full text-sm transition"
                             >
-                                Zomato <ArrowUpRight className="w-4 h-4" strokeWidth={1.5} />
+                                Order on Zomato <ArrowUpRight className="w-4 h-4" strokeWidth={1.5} />
                             </a>
                         </div>
                     </div>

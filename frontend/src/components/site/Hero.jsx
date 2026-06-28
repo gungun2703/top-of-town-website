@@ -51,7 +51,7 @@ export const Hero = () => {
                                 Explore the menu
                             </a>
                             <a
-                                href={BUSINESS.swiggy}
+                                href={BUSINESS.zomato}
                                 target="_blank"
                                 rel="noreferrer"
                                 data-testid="hero-order-btn"

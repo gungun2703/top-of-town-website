@@ -7,12 +7,12 @@ export const menuCategories = [
         tagline: "From the tandoor & the wok",
         hero: "https://images.pexels.com/photos/2233729/pexels-photo-2233729.jpeg",
         items: [
-            { name: "Crispy Corn Salt N Pepper", desc: "Fresh corn dusted in seasoned flour, deep fried with in-house masala.", price: 329, veg: true, signature: true, img: "https://images.pexels.com/photos/9609844/pexels-photo-9609844.jpeg" },
-            { name: "Tandoori Chicken Dimsums", desc: "8 pcs · roasted in tandoor flavour, served with Asian dip.", price: 299, veg: false, signature: true, img: "https://images.pexels.com/photos/5848478/pexels-photo-5848478.jpeg" },
+            { name: "Crispy Corn Salt N Pepper", desc: "Fresh corn dusted in seasoned flour, deep fried with in-house masala.", price: 329, veg: true, signature: true, img: "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=400&q=80&sig=1" },
+            { name: "Tandoori Chicken Dimsums", desc: "8 pcs · roasted in tandoor flavour, served with Asian dip.", price: 299, veg: false, signature: true, img: "https://images.unsplash.com/photo-1496116218417-1a781b1c416c?w=400&q=80" },
             { name: "Murgh Malai Tikka", desc: "Mouth-melting juicy chicken morsels, charred to order, topped with malai.", price: 429, veg: false, img: "https://images.unsplash.com/photo-1610057099443-fde8c4d50f91?w=400&q=80" },
-            { name: "Soya Cheesy Malai Chaap", desc: "Soya chaap in a delicious cream-and-spice marination, cooked to perfection.", price: 365, veg: true, img: "https://images.unsplash.com/photo-1633237308525-cd587cf71926?w=400&q=80" },
+            { name: "Soya Cheesy Malai Chaap", desc: "Soya chaap in a delicious cream-and-spice marination, cooked to perfection.", price: 365, veg: true, img: "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=400&q=80" },
             { name: "Drums of Heaven", desc: "Chicken drumsticks tossed in a red spicy dragon sauce.", price: 379, veg: false, img: "https://images.unsplash.com/photo-1567620832903-9fc6debc209f?w=400&q=80" },
-            { name: "Dahi Ke Sholey", desc: "Lightly spiced hung curd with chopped onion, chillies & deep fried.", price: 349, veg: true, img: "https://images.unsplash.com/photo-1606491956689-2ea866880c84?w=400&q=80" }
+            { name: "Dahi Ke Sholey", desc: "Lightly spiced hung curd with chopped onion, chillies & deep fried.", price: 349, veg: true, img: "https://images.unsplash.com/photo-1626100134240-71c4e0bff5a2?w=400&q=80" }
         ]
     },
     {
@@ -38,7 +38,7 @@ export const menuCategories = [
             { name: "Hyderabadi Gosht Biryani", desc: "Succulent mutton, laid on aromatic rice. Served with raita, salan & onion.", price: 499, veg: false, signature: true, img: "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=400&q=80" },
             { name: "Chicken Hyderabadi Biryani", desc: "Delicately spiced 600g portion, served with raita, salan & onion.", price: 399, veg: false, img: "https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=400&q=80" },
             { name: "Subji Biryani", desc: "Fresh vegetables, golden hued basmati & coveted spice mix.", price: 349, veg: true, img: "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=400&q=80" },
-            { name: "Peas Pulao", desc: "Fresh peas, long grain basmati & the house spice mix.", price: 299, veg: true, img: "https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?w=400&q=80" }
+            { name: "Peas Pulao", desc: "Fresh peas, long grain basmati & the house spice mix.", price: 299, veg: true, img: "https://images.unsplash.com/photo-1596797038530-2c107229654b?w=400&q=80" }
         ]
     },
     {
@@ -50,7 +50,7 @@ export const menuCategories = [
             { name: "Smoked BBQ Roasted Chicken Pizza", desc: "10\" thin crust · BBQ chicken, meatballs, onion, capsicum, mozzarella.", price: 499, veg: false, signature: true, img: "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=400&q=80" },
             { name: "Paneer Tikka Thin Crust", desc: "10\" · Tender paneer tikka, corn, olives, onion, desi tandoori cheese.", price: 399, veg: true, img: "https://images.unsplash.com/photo-1604068549290-dea0e4a305ca?w=400&q=80" },
             { name: "Classic Bolognese", desc: "Spaghetti, lamb, red wine bolognese & parmigiano reggiano.", price: 469, veg: false, img: "https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=400&q=80" },
-            { name: "Veg Alfredo Pasta", desc: "Penne with assorted vegetables and a luxurious cream sauce.", price: 349, veg: true, img: "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=400&q=80" }
+            { name: "Veg Alfredo Pasta", desc: "Penne with assorted vegetables and a luxurious cream sauce.", price: 349, veg: true, img: "https://images.unsplash.com/photo-1645112411341-6c4fd023714a?w=400&q=80" }
         ]
     },
     {
@@ -72,7 +72,7 @@ export const menuCategories = [
         hero: "https://images.unsplash.com/photo-1551024506-0bccd828d307?w=800&q=80",
         items: [
             { name: "Sizzling Brownie", desc: "Warm chocolate brownie on a sizzler with vanilla ice cream.", price: 249, veg: true, signature: true, img: "https://images.unsplash.com/photo-1551024506-0bccd828d307?w=400&q=80" },
-            { name: "Desi Ghee Gajar Halwa", desc: "ToT special · slow-cooked carrots in pure desi ghee.", price: 299, veg: true, img: "https://images.unsplash.com/photo-1606471191009-63994c53433b?w=400&q=80" }
+            { name: "Desi Ghee Gajar Halwa", desc: "ToT special · slow-cooked carrots in pure desi ghee.", price: 299, veg: true, img: "https://images.unsplash.com/photo-1635146037526-a75e6905ad78?w=400&q=80" }
         ]
     }
 ];
@@ -128,11 +128,12 @@ export const BUSINESS = {
     location: "CP-4 Regent Square Mall, Japanese Zone NIA, Neemrana, Rajasthan 301705",
     phone: "+91 9116003099",
     phoneLink: "tel:+919116003099",
+    email: "info.totneemrana@gmail.com",
+    emailLink: "mailto:info.totneemrana@gmail.com",
     hours: "11:00 AM – 11:00 PM · Daily",
     rating: "4.6",
     reviews: "439",
     instagram: "https://www.instagram.com/topofthetownneemrana/",
-    swiggy: "https://www.swiggy.com/",
-    zomato: "https://www.zomato.com/",
+    zomato: "https://www.zomato.com/neemrana/top-of-the-town-neemrana/order",
     mapEmbed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1804254.4177843365!2d74.35976928876957!3d27.965294915211132!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x396d55d98dac4c19%3A0x1fa36d93a681465e!2sTop%20of%20The%20Town%20-%20Neemrana%20%7C%20Brewery%20%7C%20Restaurant%20%7C%20Skybar!5e0!3m2!1sen!2sin!4v1782559885345!5m2!1sen!2sin"
 };
