@@ -18,9 +18,7 @@ A modern and responsive restaurant website designed to provide an engaging onlin
 - CSS3
   
 
-## Live Demo
 
-https://craft-beer-bistro-1.emergent.host/
 
 ## Installation
 
